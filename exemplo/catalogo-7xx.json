@@ -1,0 +1,293 @@
+{
+  "total": 32,
+  "agentes": [
+    {
+      "numero": 700,
+      "nome": "Publicação Segura",
+      "funcao": "publicação segura de releases, sem vazar segredo nem pular etapa",
+      "categoria": "Publicação & Release",
+      "linguagem": "TypeScript",
+      "porta": 7000,
+      "url": "http://127.0.0.1:7000/"
+    },
+    {
+      "numero": 701,
+      "nome": "Auto Tester",
+      "funcao": "testes automáticos rodando sozinhos a cada mudança",
+      "categoria": "Testes & Qualidade",
+      "linguagem": "Python",
+      "porta": 7010,
+      "url": "http://127.0.0.1:7010/"
+    },
+    {
+      "numero": 702,
+      "nome": "Web Performance",
+      "funcao": "velocidade de página medida e vigiada",
+      "categoria": "Performance & Observabilidade",
+      "linguagem": "Rust",
+      "porta": 7020,
+      "url": "http://127.0.0.1:7020/"
+    },
+    {
+      "numero": 703,
+      "nome": "Code Reviewer",
+      "funcao": "revisão de código com contexto e sugestões claras",
+      "categoria": "Código & Revisão",
+      "linguagem": "Go",
+      "porta": 7030,
+      "url": "http://127.0.0.1:7030/"
+    },
+    {
+      "numero": 704,
+      "nome": "Gerador de Testes",
+      "funcao": "testes a partir do comportamento real",
+      "categoria": "Testes & Qualidade",
+      "linguagem": "TypeScript",
+      "porta": 7040,
+      "url": "http://127.0.0.1:7040/"
+    },
+    {
+      "numero": 705,
+      "nome": "Cobertura Viva",
+      "funcao": "onde testes realmente chegam",
+      "categoria": "Testes & Qualidade",
+      "linguagem": "Python",
+      "porta": 7050,
+      "url": "http://127.0.0.1:7050/"
+    },
+    {
+      "numero": 706,
+      "nome": "Auditor de Acessibilidade",
+      "funcao": "WCAG página por página",
+      "categoria": "Web & Experiência",
+      "linguagem": "Rust",
+      "porta": 7060,
+      "url": "http://127.0.0.1:7060/"
+    },
+    {
+      "numero": 707,
+      "nome": "SEO Técnico",
+      "funcao": "saúde técnica para buscadores",
+      "categoria": "Web & Experiência",
+      "linguagem": "Go",
+      "porta": 7070,
+      "url": "http://127.0.0.1:7070/"
+    },
+    {
+      "numero": 708,
+      "nome": "Guardião de Dependências",
+      "funcao": "vulns/atualizações",
+      "categoria": "Dependências & Migração",
+      "linguagem": "TypeScript",
+      "porta": 7080,
+      "url": "http://127.0.0.1:7080/"
+    },
+    {
+      "numero": 709,
+      "nome": "Analista de Bundle",
+      "funcao": "o que pesa no JS",
+      "categoria": "Web & Experiência",
+      "linguagem": "Python",
+      "porta": 7090,
+      "url": "http://127.0.0.1:7090/"
+    },
+    {
+      "numero": 710,
+      "nome": "Migrador de Framework",
+      "funcao": "upgrades em passos seguros",
+      "categoria": "Dependências & Migração",
+      "linguagem": "Rust",
+      "porta": 7100,
+      "url": "http://127.0.0.1:7100/"
+    },
+    {
+      "numero": 711,
+      "nome": "Documentação Viva",
+      "funcao": "docs que nascem do código",
+      "categoria": "Documentação & Conhecimento",
+      "linguagem": "Go",
+      "porta": 7110,
+      "url": "http://127.0.0.1:7110/"
+    },
+    {
+      "numero": 712,
+      "nome": "Changelog Automático",
+      "funcao": "releases a partir dos commits",
+      "categoria": "Publicação & Release",
+      "linguagem": "TypeScript",
+      "porta": 7120,
+      "url": "http://127.0.0.1:7120/"
+    },
+    {
+      "numero": 713,
+      "nome": "Release Manager",
+      "funcao": "versionamento/tags/publicação",
+      "categoria": "Publicação & Release",
+      "linguagem": "Python",
+      "porta": 7130,
+      "url": "http://127.0.0.1:7130/"
+    },
+    {
+      "numero": 714,
+      "nome": "Monitor de Uptime",
+      "funcao": "disponibilidade/latência 24h",
+      "categoria": "Performance & Observabilidade",
+      "linguagem": "Rust",
+      "porta": 7140,
+      "url": "http://127.0.0.1:7140/"
+    },
+    {
+      "numero": 715,
+      "nome": "Logs Inteligentes",
+      "funcao": "erros agrupados, causas",
+      "categoria": "Performance & Observabilidade",
+      "linguagem": "Go",
+      "porta": 7150,
+      "url": "http://127.0.0.1:7150/"
+    },
+    {
+      "numero": 716,
+      "nome": "Profiler",
+      "funcao": "gargalos CPU/memória",
+      "categoria": "Performance & Observabilidade",
+      "linguagem": "TypeScript",
+      "porta": 7160,
+      "url": "http://127.0.0.1:7160/"
+    },
+    {
+      "numero": 717,
+      "nome": "Auditor de Banco",
+      "funcao": "consultas lentas/índices",
+      "categoria": "Dados & Infra",
+      "linguagem": "Python",
+      "porta": 7170,
+      "url": "http://127.0.0.1:7170/"
+    },
+    {
+      "numero": 718,
+      "nome": "Testador de Contratos",
+      "funcao": "APIs cumprem promessas",
+      "categoria": "Testes & Qualidade",
+      "linguagem": "Rust",
+      "porta": 7180,
+      "url": "http://127.0.0.1:7180/"
+    },
+    {
+      "numero": 719,
+      "nome": "Regressão Visual",
+      "funcao": "diferenças de tela",
+      "categoria": "Testes & Qualidade",
+      "linguagem": "Go",
+      "porta": 7190,
+      "url": "http://127.0.0.1:7190/"
+    },
+    {
+      "numero": 720,
+      "nome": "Lighthouse CI",
+      "funcao": "performance a cada commit",
+      "categoria": "Performance & Observabilidade",
+      "linguagem": "TypeScript",
+      "porta": 7200,
+      "url": "http://127.0.0.1:7200/"
+    },
+    {
+      "numero": 721,
+      "nome": "Lint Personalizado",
+      "funcao": "regras do time virando código",
+      "categoria": "Código & Revisão",
+      "linguagem": "Python",
+      "porta": 7210,
+      "url": "http://127.0.0.1:7210/"
+    },
+    {
+      "numero": 722,
+      "nome": "Refatoração Assistida",
+      "funcao": "código limpo em passos verificados",
+      "categoria": "Código & Revisão",
+      "linguagem": "Rust",
+      "porta": 7220,
+      "url": "http://127.0.0.1:7220/"
+    },
+    {
+      "numero": 723,
+      "nome": "Débito Técnico",
+      "funcao": "mapa do que pagar primeiro",
+      "categoria": "Código & Revisão",
+      "linguagem": "Go",
+      "porta": 7230,
+      "url": "http://127.0.0.1:7230/"
+    },
+    {
+      "numero": 724,
+      "nome": "Onboarding de Repo",
+      "funcao": "repo explicado em minutos",
+      "categoria": "Documentação & Conhecimento",
+      "linguagem": "TypeScript",
+      "porta": 7240,
+      "url": "http://127.0.0.1:7240/"
+    },
+    {
+      "numero": 725,
+      "nome": "Arquitetura Visual",
+      "funcao": "diagramas vivos do código",
+      "categoria": "Documentação & Conhecimento",
+      "linguagem": "Python",
+      "porta": 7250,
+      "url": "http://127.0.0.1:7250/"
+    },
+    {
+      "numero": 726,
+      "nome": "Feature Flags",
+      "funcao": "lançamentos graduais, botão de pânico",
+      "categoria": "Produto & Experimentos",
+      "linguagem": "Rust",
+      "porta": 7260,
+      "url": "http://127.0.0.1:7260/"
+    },
+    {
+      "numero": 727,
+      "nome": "Experimentos",
+      "funcao": "A/B com estatística honesta",
+      "categoria": "Produto & Experimentos",
+      "linguagem": "Go",
+      "porta": 7270,
+      "url": "http://127.0.0.1:7270/"
+    },
+    {
+      "numero": 728,
+      "nome": "Custos de Nuvem",
+      "funcao": "para onde vai o dinheiro da infra",
+      "categoria": "Dados & Infra",
+      "linguagem": "TypeScript",
+      "porta": 7280,
+      "url": "http://127.0.0.1:7280/"
+    },
+    {
+      "numero": 729,
+      "nome": "Auditor de Infra",
+      "funcao": "IaC revisada e segura",
+      "categoria": "Dados & Infra",
+      "linguagem": "Python",
+      "porta": 7290,
+      "url": "http://127.0.0.1:7290/"
+    },
+    {
+      "numero": 730,
+      "nome": "Chaos Testing",
+      "funcao": "quebre de propósito",
+      "categoria": "Testes & Qualidade",
+      "linguagem": "Rust",
+      "porta": 7300,
+      "url": "http://127.0.0.1:7300/"
+    },
+    {
+      "numero": 731,
+      "nome": "Qualidade de Dados",
+      "funcao": "anomalias cedo",
+      "categoria": "Testes & Qualidade",
+      "linguagem": "Go",
+      "porta": 7310,
+      "url": "http://127.0.0.1:7310/"
+    }
+  ]
+}

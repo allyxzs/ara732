@@ -1,0 +1,15 @@
+{
+  "name": "ara732-central-de-engenharia",
+  "version": "1.0.0",
+  "description": "Central de Engenharia: catálogo/hub local da família 7xx (700–731), painel sinóptico e sonda só em 127.0.0.1.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
